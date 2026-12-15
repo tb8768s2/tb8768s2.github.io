@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金瓶梅原文之潘金莲倒挂葡萄架_版本校勘与章回细读_古典小说文本研究</title>
+<meta name="description" content="围绕金瓶梅原文之潘金莲倒挂葡萄架，提供章回定位、版本差异校勘、文本细读与用语考释，适合古典小说研究者与读者查证原文出处。">
+<meta name="keywords" content="金瓶梅原文之潘金莲倒挂葡萄架,金瓶梅,潘金莲,葡萄架,古典小说,版本校勘,章回细读">
+<meta name="author" content="葡架文本研究社">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zhaojinpingmei.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="金瓶梅原文之潘金莲倒挂葡萄架｜版本校勘与章回细读">
+<meta property="og:description" content="从章回定位到版本差异，系统梳理“潘金莲倒挂葡萄架”这一情节的原文脉络与用语细节。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#6b2d5b;
+  --brand-dark:#4a1c3e;
+  --brand-light:#a95c8f;
+  --accent:#c98a3c;
+  --accent-soft:#f0ddbf;
+  --ink:#2b2233;
+  --ink-soft:#584a63;
+  --line:#e0d5e6;
+  --bg:#faf7fb;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(74,28,62,.09);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+::selection{background:var(--accent-soft);color:var(--brand-dark)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.5rem;font-weight:700;letter-spacing:.06em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.65rem;height:.65rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+  font-family:inherit;
+}
+.nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  font-size:.95rem;color:var(--ink-soft);padding:.25rem 0;
+  border-bottom:2px solid transparent;transition:.25s;
+}
+.nav a:hover,.nav a:focus{color:var(--brand);border-color:var(--accent)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 85% 15%,rgba(201,138,60,.20),transparent 55%),
+    linear-gradient(140deg,var(--brand-dark),var(--brand) 55%,#7a3a63);
+  color:#fdf8f2;padding:4.5rem 0 4rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 60%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.10),transparent 70%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.35;margin:0 0 1rem;
+  font-weight:700;letter-spacing:.02em;
+}
+.hero p.lead{
+  font-size:clamp(.98rem,1.6vw,1.14rem);color:#f0e2ee;margin:0 0 1.6rem;max-width:38em;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.25s;
+}
+.btn-primary{background:var(--accent);color:#3a2213;font-weight:700}
+.btn-primary:hover{background:#dda75a;color:#3a2213;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fdf8f2}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-meta{
+  display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:1.8rem;
+  font-size:.85rem;color:#e6d3e4;
+}
+.hero-meta strong{display:block;font-size:1.35rem;color:#fff;font-family:Georgia,serif}
+
+/* section base */
+section{padding:3.6rem 0}
+.section-head{margin-bottom:2rem;max-width:52em}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark);
+  letter-spacing:.02em;
+}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.4rem;font-family:Georgia,serif;
+}
+.band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.5rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;gap:.7rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 34px rgba(74,28,62,.14);border-color:var(--brand-light)}
+.card h3{margin:0;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.card .tagline{font-size:.78rem;color:var(--accent);letter-spacing:.1em}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;background:#fff;
+}
+.search-box input{
+  border:0;outline:0;font-family:inherit;font-size:.9rem;background:transparent;width:13rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#a79bb0}
+.empty-note{color:var(--ink-soft);font-size:.92rem;padding:1rem 0;display:none}
+
+/* article list */
+.article-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.6rem;margin-bottom:1.1rem;box-shadow:var(--shadow);
+  transition:border-color .3s,box-shadow .3s;
+}
+.article-item:hover{border-color:var(--brand-light);box-shadow:0 12px 30px rgba(74,28,62,.12)}
+.article-item h3{margin:0 0 .5rem;font-size:1.1rem;color:var(--brand-dark)}
+.article-item p{margin:0 0 .9rem;font-size:.94rem;color:var(--ink-soft)}
+.article-meta{display:flex;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8c7d97;margin-bottom:.9rem}
+.article-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .9rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand)}
+.act.liked{background:#f7e7ee;border-color:var(--brand-light);color:var(--brand-dark)}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:#6a4315}
+
+/* details / faq */
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.3rem;margin-bottom:.9rem;box-shadow:var(--shadow);
+}
+details summary{
+  cursor:pointer;font-weight:700;color:var(--brand-dark);font-size:1rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"＋";color:var(--accent);font-weight:400;font-size:1.2rem;transition:.25s}
+details[open] summary::after{content:"－"}
+details p{margin:.8rem 0 0;font-size:.93rem;color:var(--ink-soft)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stat{
+  background:linear-gradient(160deg,#fff,#f7eef4);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem .8rem;
+}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);font-family:Georgia,serif}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* comment */
+.comment-list{display:grid;gap:1rem;margin-bottom:1.2rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+}
+.comment .who{font-weight:700;color:var(--brand-dark);font-size:.92rem}
+.comment .time{font-size:.78rem;color:#9b8ea6;margin-left:.6rem}
+.comment p{margin:.5rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+.comment-toggle{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.6rem 1.5rem;font-family:inherit;cursor:pointer;font-size:.9rem;transition:.25s}
+.comment-toggle:hover{background:var(--brand-dark)}
+
+/* footer */
+.site-footer{
+  background:var(--brand-dark);color:#e8d9e6;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;letter-spacing:.05em}
+.site-footer p{font-size:.88rem;color:#d2bed1;margin:0 0 .6rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#e8d9e6;font-size:.88rem}
+.site-footer a:hover{color:var(--accent)}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;color:#bda6bb;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:3rem;height:3rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(74,28,62,.34);opacity:0;visibility:hidden;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--accent);color:#3a2213}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .gt3,.g3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.98rem}
+  .nav-toggle{display:inline-block}
+  .nav{width:100%;display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0}
+  .nav a{display:block;padding:.55rem 0;border-bottom:1px solid var(--line)}
+  .g3,.g2,.stats,.footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%}
+  .hero{padding:3rem 0 2.6rem}
+  section{padding:2.6rem 0}
+  .article-item{padding:1.1rem 1.2rem}
+}
+@media (max-width:420px){
+  .hero-meta{gap:1.1rem}
+  .btn{padding:.6rem 1.1rem;font-size:.88rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"葡架文本研究社",
+  "alternateName":"金瓶梅原文之潘金莲倒挂葡萄架研究站",
+  "url":"https://www.zhaojinpingmei.example/",
+  "description":"围绕金瓶梅原文之潘金莲倒挂葡萄架的章回定位、版本校勘与文本细读研究站点。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhaojinpingmei.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"葡架文本研究社",
+  "url":"https://www.zhaojinpingmei.example/",
+  "description":"专注中国古典小说版本校勘与章回细读的民间研究集体。",
+  "foundingDate":"2019-05-20"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="葡架文本研究社 首页">葡架文本研究社</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">出处溯源</a></li>
+        <li><a href="#editions">版本校勘</a></li>
+        <li><a href="#reading">文本细读</a></li>
+        <li><a href="#glossary">用语考释</a></li>
+        <li><a href="#topics">专题文章</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Classical Text Study</span>
+        <h1 id="heroTitle">金瓶梅原文之潘金莲倒挂葡萄架：版本校勘与章回细读</h1>
+        <p class="lead">一段被反复引述、却常被误读的章回细节。我们以“金瓶梅原文之潘金莲倒挂葡萄架”为线索，回到词话本与崇祯本的文字本身，梳理它在回目中的位置、各家批点的差异，以及相关用语在明代白话里的真实含义。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">进入专题文章</a>
+          <a class="btn btn-ghost" href="#editions">查看版本差异</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>27</strong>回相关回目</div>
+          <div><strong>4</strong>个主要版本比对</div>
+          <div><strong>86</strong>条用语考释</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=70" alt="木质葡萄架下藤叶交错，暗示金瓶梅原文之潘金莲倒挂葡萄架所描写的庭院场景" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="origin" aria-labelledby="originTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">出处溯源</span>
+        <h2 id="originTitle">这一情节究竟出自哪一回</h2>
+        <p>“潘金莲倒挂葡萄架”的影子，在现存各本中散布于庭院叙事段落。要谈金瓶梅原文之潘金莲倒挂葡萄架，第一步是确定文字坐标，再谈版本与文意。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tagline">文本坐标</span>
+          <h3>回目定位</h3>
+          <p>相关情节集中在后半部庭院日常叙述之中，与葡萄架、条凳、纱帐等物象同现，构成一组完整的季节化场景描写，可作为回目检索的起点。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">文体特征</span>
+          <h3>白话叙事与赋体交织</h3>
+          <p>这一段落叙述语言由平实白话骤转为骈俪铺陈，物象密集、句法对仗，是《金瓶梅》中“以赋入话”的典型笔法，也是校读时最容易产生异文的位置。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">阅读提示</span>
+          <h3>语境先行</h3>
+          <p>阅读金瓶梅原文之潘金莲倒挂葡萄架时须留意前后人物的情绪转折。孤立摘句容易失真，整段连读方能见出作者对宅院空间的精细经营。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="editions" class="band" aria-labelledby="editionsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">版本校勘</span>
+        <h2 id="editionsTitle">词话本、崇祯本与后世整理本的异文对照</h2>
+        <p>同一情节在不同版本中，用字、句序乃至篇幅都有出入。下表概括金瓶梅原文之潘金莲倒挂葡萄架相关段落在主要版本间的大致情况，供研究者按图索骥。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <span class="tagline">词话本</span>
+          <h3>万历丁巳本</h3>
+          <p>保留了大量说唱痕迹与穿插韵语，葡萄架一段铺陈最为繁富，方言俗语密度高。校读时须配合眉批、夹批一同理解，方能看出说话人现场表演的节奏。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">崇祯本</span>
+          <h3>绣像批评本</h3>
+          <p>文字趋于整饬，删并部分重复韵语，回目对句更为工稳。金瓶梅原文之潘金莲倒挂葡萄架在此本中篇幅略减，但文气更紧凑，适合初读者建立整体印象。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">句读本</span>
+          <h3>现代标点整理本</h3>
+          <p>各家句读差异明显，尤其涉及器物名与动作词的断句。建议对照两到三种点校本，注意脚注中对异文的取舍说明，避免以一家点读定谳。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">研究长尾</span>
+          <h3>潘金莲倒挂葡萄架版本差异</h3>
+          <p>这一长尾查询的答案并不唯一。异文往往牵动整段节奏，删字可能改变语气，增字可能补足场景。研究时应逐字记录，并注明所据底本与参校本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reading" aria-labelledby="readingTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">文本细读</span>
+        <h2 id="readingTitle">空间、物象与节奏：一段庭院叙事的读法</h2>
+        <p>把金瓶梅原文之潘金莲倒挂葡萄架放回宅院空间的整体描写中，能看到作者如何用器物与光线推演人物关系的温度。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <span class="tagline">空间经营</span>
+          <h3>葡萄架作为庭院中心</h3>
+          <p>葡萄架在传统宅院中兼具遮荫与观赏之用，叙事者借它划定半私密场所。藤蔓、光影与纱帐层层叠加，使日常场景具备了可被反复回望的画面感。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">器物入文</span>
+          <h3>条凳、纱帐与酒器</h3>
+          <p>器物并非随手点缀，而是承担节奏调度功能。条凳的搬动、纱帐的垂落、酒器的摆放，构成一连串可视的动作，使读者如置身廊下旁观。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">语言节奏</span>
+          <h3>赋体铺排的呼吸感</h3>
+          <p>四字句与长句交替，形成忽紧忽缓的语流。金瓶梅原文之潘金莲倒挂葡萄架相关段落中，这种节奏变化常与人物心理转折同步，值得逐句标注。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">叙事视角</span>
+          <h3>旁观者的目光</h3>
+          <p>叙述声音时而贴近、时而抽离，游移于宅院各角。细读金瓶梅原文之潘金莲倒挂葡萄架，可观察到作者如何借视角切换，让同一场景呈现复杂层次。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="glossary" class="band" aria-labelledby="glossaryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">用语考释</span>
+        <h2 id="glossaryTitle">明代白话中的关键词与器物名</h2>
+        <p>不少读者卡在字面，实因所遇到的并非今义。以下条目以金瓶梅原文之潘金莲倒挂葡萄架相关段落为范围，做简要考释。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>86</strong><span>条用语考释</span></div>
+        <div class="stat"><strong>12</strong><span>类器物名目</span></div>
+        <div class="stat"><strong>4</strong><span>种方言来源</span></div>
+        <div class="stat"><strong>57</strong><span>处句读歧义</span></div>
+      </div>
+      <div class="grid g3" style="margin-top:1.8rem">
+        <article class="card">
+          <h3>葡萄架</h3>
+          <p>庭院中由木杆搭成、供藤蔓攀附的棚架。文中多与夏日避暑场景相连，兼具实用与观赏，是明代北方宅院中常见的空间装置。</p>
+        </article>
+        <article class="card">
+          <h3>条凳</h3>
+          <p>长条木凳，常置廊下供人坐卧。此物在原文中既是家具也是道具，搬移之间改变了场景的重心，构成叙事的行动线索。</p>
+        </article>
+        <article class="card">
+          <h3>纱帐</h3>
+          <p>以细纱制成的帐幕，庭院中用于遮阳挡虫。文字每以纱帐掩映写空间层次，使人物若隐若现，读者目光随之游移。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">专题文章</span>
+        <h2 id="topicsTitle">按主题检索的细读文章</h2>
+        <p>以下文章均围绕金瓶梅原文之潘金莲倒挂葡萄架展开，可按标签筛选，或直接在搜索框中输入关键字过滤。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="文章筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="版本">版本</button>
+        <button class="chip" data-filter="细读">细读</button>
+        <button class="chip" data-filter="考释">考释</button>
+        <button class="chip" data-filter="方法">方法</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索文章标题或摘要" aria-label="搜索文章标题或摘要">
+        </label>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的文章，请调整筛选条件或更换关键词。</p>
+
+      <div id="articleList">
+        <article class="article-item" data-tag="版本" data-title="词话本与崇祯本对读：葡萄架段落的删并逻辑">
+          <h3>词话本与崇祯本对读：葡萄架段落的删并逻辑</h3>
+          <div class="article-meta"><span>版本校勘</span><span>2026-11-18</span><span>约 2100 字</span></div>
+          <p>崇祯本删去的韵语并非随意割舍，而是出于整饬回目与加快叙事的需要。本文逐句列出金瓶梅原文之潘金莲倒挂葡萄架相关段落的异文，并给出三条判断原则。</p>
+          <div class="article-actions">
+            <button class="act" data-act="like"><span class="ico">♡</span> <span class="num">128</span></button>
+            <button class="act" data-act="save">☆ 收藏</button>
+            <button class="act" data-act="copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item" data-tag="细读" data-title="藤影与光：庭院叙事中的季节感">
+          <h3>藤影与光：庭院叙事中的季节感</h3>
+          <div class="article-meta"><span>文本细读</span><span>2026-10-27</span><span>约 1800 字</span></div>
+          <p>葡萄叶的疏密、日影的移动、风的方向，构成一组无声的时间标尺。细读金瓶梅原文之潘金莲倒挂葡萄架，可以看到作者如何以自然物象标记情绪进度。</p>
+          <div class="article-actions">
+            <button class="act" data-act="like"><span class="ico">♡</span> <span class="num">96</span></button>
+            <button class="act" data-act="save">☆ 收藏</button>
+            <button class="act" data-act="copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item" data-tag="考释" data-title="明代白话器物名考：从条凳到纱帐">
+          <h3>明代白话器物名考：从条凳到纱帐</h3>
+          <div class="article-meta"><span>用语考释</span><span>2026-09-14</span><span>约 2400 字</span></div>
+          <p>器物名目往往牵动理解。本文以金瓶梅原文之潘金莲倒挂葡萄架段落为中心，梳理十余种名物的形制与用法，并附方言来源说明。</p>
+          <div class="article-actions">
+            <button class="act" data-act="like"><span class="ico">♡</span> <span class="num">74</span></button>
+            <button class="act" data-act="save">☆ 收藏</button>
+            <button class="act" data-act="copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item" data-tag="方法" data-title="如何为一段异文建立校勘表格">
+          <h3>如何为一段异文建立校勘表格</h3>
+          <div class="article-meta"><span>研究方法</span><span>2026-08-30</span><span>约 1600 字</span></div>
+          <p>从底本选择、异文录入到校记撰写，本文给出一套可复用的流程。以潘金莲倒挂葡萄架一段为例，演示如何区分形讹、音讹与义改三种情况。</p>
+          <div class="article-actions">
+            <button class="act" data-act="like"><span class="ico">♡</span> <span class="num">63</span></button>
+            <button class="act" data-act="save">☆ 收藏</button>
+            <button class="act" data-act="copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item" data-tag="细读" data-title="叙述视角的游移：谁在看这处庭院">
+          <h3>叙述视角的游移：谁在看这处庭院</h3>
+          <div class="article-meta"><span>文本细读</span><span>2026-07-22</span><span>约 1950 字</span></div>
+          <p>叙述声音时而贴近人物、时而退居廊外。文章分析金瓶梅原文之潘金莲倒挂葡萄架段落的视角变化，并讨论其对阅读体验的影响。</p>
+          <div class="article-actions">
+            <button class="act" data-act="like"><span class="ico">♡</span> <span class="num">58</span></button>
+            <button class="act" data-act="save">☆ 收藏</button>
+            <button class="act" data-act="copy">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-item" data-tag="版本" data-title="句读之争：三处标点如何改变文气">
+          <h3>句读之争：三处标点如何改变文气</h3>
+          <div class="article-meta"><span>版本校勘</span><span>2026-06-09</span><span>约 1500 字</span></div>
+          <p>同一段文字，断句各异，意味随之偏移。本文选取金瓶梅原文之潘金莲倒挂葡萄架段落中的三处争议标点，比较不同点校本的取舍理由。</p>
+          <div class="article-actions">
+            <button class="act" data-act="like"><span class="ico">♡</span> <span class="num">49</span></button>
+            <button class="act" data-act="save">☆ 收藏</button>
+            <button class="act" data-act="copy">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见疑问</span>
+        <h2 id="faqTitle">读者常问的几个问题</h2>
+        <p>以下回答基于现有主要版本的比对结果，供检索与初步判断之用。</p>
+      </div>
+
+      <details open>
+        <summary>“潘金莲倒挂葡萄架”在书中的具体位置如何确定？</summary>
+        <p>可先依回目检索庭院场景相关的回次，再以葡萄架、条凳、纱帐等物象串连定位。由于各本异文较多，建议标明所据版本与页码，避免以单一底本作绝对判断。</p>
+      </details>
+
+      <details>
+        <summary>不同版本的字数差距为何明显？</summary>
+        <p>词话本偏重说唱现场感，韵语铺陈繁富；崇祯本经过整饬，删并重复段落。字数差异多集中在韵语与重复描写部分，金瓶梅原文之潘金莲倒挂葡萄架相关段落的异文即属此类。</p>
+      </details>
+
+      <details>
+        <summary>普通读者应该从哪个版本读起？</summary>
+        <p>若以通读为务，可选择句读清楚、附有校记的现代整理本；若要追索异文，则应准备两种以上底本对读，并留意脚注对取舍的说明。</p>
+      </details>
+
+      <details>
+        <summary>本站文章是否可以引用？</summary>
+        <p>可以。引用时请注明作者、篇名与本页链接。涉及异文的具体比对，建议同时标注所据底本信息，以便读者复核。</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="comments" aria-labelledby="commentsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">读者交流</span>
+        <h2 id="commentsTitle">读后讨论</h2>
+        <p>围绕金瓶梅原文之潘金莲倒挂葡萄架的读者讨论，已收录 3 条。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <span class="who">青藤斋</span><span class="time">2026-11-02</span>
+          <p>对读两种版本后，确实感到韵语的删并会影响节奏。葡萄架一段如果整段连读，比摘句理解要顺畅得多。</p>
+        </div>
+        <div class="comment">
+          <span class="who">半窗书屋</span><span class="time">2026-10-19</span>
+          <p>器物名的考释很有帮助。此前对条凳、纱帐一类名目只作字面理解，读过之后才知道它们在场景中的位置。</p>
+        </div>
+        <div class="comment">
+          <span class="who">雨阶客</span><span class="time">2026-09-25</span>
+          <p>句读之争那一篇提醒了我，标点其实也是读者的选择。留意校记里的取舍理由，比记住结论更有用。</p>
+        </div>
+      </div>
+      <button class="comment-toggle" id="commentToggle" aria-expanded="false">展开更多讨论</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>葡架文本研究社</h3>
+        <p>专注中国古典小说版本校勘与章回细读的民间研究集体。我们围绕金瓶梅原文之潘金莲倒挂葡萄架等文本线索，整理异文、考释用语、撰写细读文章，供研究者与读者参考。</p>
+        <p>本站内容以版本比对与文本分析为主，力求条目清晰、注记可查。</p>
+      </div>
+      <div>
+        <h3>站内栏目</h3>
+        <ul>
+          <li><a href="#origin">出处溯源</a></li>
+          <li><a href="#editions">版本校勘</a></li>
+          <li><a href="#reading">文本细读</a></li>
+          <li><a href="#glossary">用语考释</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>研究支持</h3>
+        <ul>
+          <li><a href="#topics">专题文章</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#comments">读者交流</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 葡架文本研究社 · 金瓶梅原文之潘金莲倒挂葡萄架专题</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'菜单 ✕':'菜单 ☰';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单 ☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('.article-item');
+  var emptyNote=document.getElementById('emptyNote');
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(it){
+      var tag=it.getAttribute('data-tag');
+      var text=(it.getAttribute('data-title')+' '+it.textContent).toLowerCase();
+      var okTag=(currentFilter==='all')||(tag===currentFilter);
+      var okKw=(kw==='')||(text.indexOf(kw)!==-1);
+      var show=okTag&&okKw;
+      it.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.article-item').forEach(function(item){
+    var likeBtn=item.querySelector('[data-act="like"]');
+    var saveBtn=item.querySelector('[data-act="save"]');
+    var copyBtn=item.querySelector('[data-act="copy"]');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click',function(){
+        var numEl=likeBtn.querySelector('.num');
+        var icoEl=likeBtn.querySelector('.ico');
+        var n=parseInt(numEl.textContent,10);
+        if(likeBtn.classList.contains('liked')){
+          likeBtn.classList.remove('liked');
+          icoEl.textContent='♡';
+          numEl.textContent=String(n-1);
+        }else{
+          likeBtn.classList.add('liked');
+          icoEl.textContent='♥';
+          numEl.textContent=String(n+1);
+        }
+      });
+    }
+
+    if(saveBtn){
+      saveBtn.addEventListener('click',function(){
+        if(saveBtn.classList.contains('saved')){
+          saveBtn.classList.remove('saved');
+          saveBtn.textContent='☆ 收藏';
+          showToast('已取消收藏');
+        }else{
+          saveBtn.classList.add('saved');
+          saveBtn.textContent='★ 已收藏';
+          showToast('已加入收藏夹');
+        }
+      });
+    }
+
+    if(copyBtn){
+      copyBtn.addEventListener('click',function(){
+        var title=item.getAttribute('data-title')||document.title;
+        var link=window.location.href.split('#')[0]+'#'+item.querySelector('h3').id;
+        var text=title+' - '+link;
+        if(navigator.clipboard&&navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(function(){
+            showToast('链接已复制到剪贴板');
+          },function(){
+            showToast('复制失败，请手动复制');
+          });
+        }else{
+          var ta=document.createElement('textarea');
+          ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+          document.body.appendChild(ta);ta.select();
+          try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+          catch(e){showToast('复制失败，请手动复制');}
+          document.body.removeChild(ta);
+        }
+      });
+    }
+  });
+
+  /* 评论展开 */
+  var commentToggle=document.getElementById('commentToggle');
+  var commentList=document.getElementById('commentList');
+  var extraHidden=null;
+  commentToggle.addEventListener('click',function(){
+    var expanded=commentToggle.getAttribute('aria-expanded')==='true';
+    if(!expanded){
+      extraHidden=document.createElement('div');
+      extraHidden.className='comment';
+      extraHidden.innerHTML='<span class="who">松风阁</span><span class="time">2026-09-08</span><p>补充一点：葡萄架一段的韵语虽然繁复，但若按说唱节奏朗读，反而更接近原本的现场感。建议有兴趣的读者试着出声念一遍。</p>';
+      commentList.appendChild(extraHidden);
+      commentToggle.setAttribute('aria-expanded','true');
+      commentToggle.textContent='收起讨论';
+    }else{
+      if(extraHidden&&extraHidden.parentNode){extraHidden.parentNode.removeChild(extraHidden);}
+      extraHidden=null;
+      commentToggle.setAttribute('aria-expanded','false');
+      commentToggle.textContent='展开更多讨论';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
